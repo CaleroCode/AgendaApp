@@ -1,0 +1,6 @@
+oracleJdk-25/
+*.class
+/target/
+.idea/
+.vscode/
+*.log
